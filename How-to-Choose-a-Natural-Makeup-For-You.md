@@ -11,8 +11,3 @@ Beige, gold, and brown are some of the earth tones that can be applied on your e
 On the other hand, if you are having a hard time choosing the right shade for your blush, try to exercise for at least an hour. Take a look at your cheeks and remember how red it is after working out. Get a blush that is almost the same shade or close to that.
 
 Visit [BSKIN](https://www.bskin.com/) for more information on the right products for your skin to achieve that natural makeup look.
-
-BSKIN
-211 Henderson Rd, Singapore 159552
-65 6273 9277
-customercare_sg@bskin.com
